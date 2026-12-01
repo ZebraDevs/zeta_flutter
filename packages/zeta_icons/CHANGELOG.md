@@ -1,5 +1,17 @@
 
 
+## [1.9.10](https://github.com/ZebraDevs/zeta-icons/compare/zeta-icons-1.9.9...zeta-icons-1.9.10) (2026-12-01)
+
+### ✅ Icons Added
+
+* **Printer:** Printer Profile Manager <img src='https://raw.githubusercontent.com/ZebraDevs/zeta-icons/refs/heads/main/outputs/png/printer_profile_manager_round.png' alt='Printer Profile Manager'  width='24px' height='24px'/>
+
+### 🎨 Icons Updated
+
+* **Printer:** Reset Network <img src='https://raw.githubusercontent.com/ZebraDevs/zeta-icons/refs/heads/main/outputs/png/reset_network_round.png' alt='Reset Network' width='24px' height='24px'/>* **Printer:** Restart Printer <img src='https://raw.githubusercontent.com/ZebraDevs/zeta-icons/refs/heads/main/outputs/png/restart_printer_round.png' alt='Restart Printer' width='24px' height='24px'/>
+
+
+
 ## [1.9.9](https://github.com/ZebraDevs/zeta-icons/compare/zeta-icons-1.9.8...zeta-icons-1.9.9) (2026-10-29)
 
 ### ✅ Icons Added
